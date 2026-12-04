@@ -1,5 +1,5 @@
 context:
-  version: "0.4.3"
+  version: "0.5.0"
 
 package:
   name: release-plz
@@ -7,7 +7,7 @@ package:
 
 source:
   url: https://github.com/release-plz/release-plz/archive/refs/tags/release-plz-v${{ version }}.tar.gz
-  sha256: aa04f023f883e6d1905a92a9bad860e1af552e76d92c56aea633d00af216bc98
+  sha256: f73ab29158ef8ec5aeabddcb6b3b99dc958c1aa59d6418226b2c1567b6886603
 
 build:
   number: 0
